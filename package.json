@@ -16,6 +16,6 @@
     "critic": "node scripts/critic.mjs"
   },
   "devDependencies": {
-    "node-web-audio-api": "^2.2.0"
+    "node-web-audio-api": "^2.3.0"
   }
 }
